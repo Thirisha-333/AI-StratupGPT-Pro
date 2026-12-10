@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>StartupGPT Results</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚀 StartupGPT Results</h1>
+
+    <div class="card">
+        <h2>{{ idea }}</h2>
+    </div>
+
+    <div class="card">
+        <h3>📈 Market Gap Analysis</h3>
+        <p>{{ gap }}</p>
+    </div>
+
+    <div class="card">
+        <h3>📊 SWOT Analysis</h3>
+
+        <p><b>Strength:</b> {{ strength }}</p>
+        <p><b>Weakness:</b> {{ weakness }}</p>
+        <p><b>Opportunity:</b> {{ opportunity }}</p>
+        <p><b>Threat:</b> {{ threat }}</p>
+    </div>
+
+    <div class="card">
+        <h3>🎯 Success Probability</h3>
+        <p>{{ success }}%</p>
+    </div>
+
+   <div class="card">
+    <h3>🏆 Startup Health Score</h3>
+
+    <progress
+        value="{{ health }}"
+        max="100">
+    </progress>
+
+    <p>{{ health }}/100</p>
+
+</div>
+<div class="card">
+
+    <h3>📊 Success Analysis Chart</h3>
+
+    <img
+    src="{{ url_for('static', filename='chart.png') }}"
+    width="300">
+
+</div>
+
+    <div class="card">
+        <h3>💰 Revenue Forecast</h3>
+        <p>₹ {{ revenue }} Lakhs</p>
+    </div>
+
+    <div class="card">
+        <h3>🛑 Startup Collision Detector</h3>
+        <p>Similarity Score : {{ collision }}%</p>
+    </div>
+
+    <div class="card">
+        <h3>⚠ Failure Simulation</h3>
+        <p>{{ failure }}</p>
+    </div>
+
+    <div class="card">
+        <h3>🔍 Hidden Opportunity</h3>
+        <p>{{ hidden }}</p>
+    </div>
+
+    <div class="card">
+        <h3>⏳ Startup Time Machine</h3>
+
+        <p>Year 1 Revenue : ₹ {{ year1 }} Lakhs</p>
+        <p>Year 3 Revenue : ₹ {{ year3 }} Lakhs</p>
+        <p>Year 5 Revenue : ₹ {{ year5 }} Lakhs</p>
+    </div>
+
+    <div class="card">
+    <h3>🏆 Overall Startup Score</h3>
+
+    <h2>{{ overall_score }}</h2>
+
+    <h3>{{ grade }}</h3>
+</div>
+
+<div class="card">
+
+    <h3>🤖 AI Recommendations</h3>
+
+    <ul>
+
+    {% for rec in recommendations %}
+
+        <li>{{ rec }}</li>
+
+    {% endfor %}
+
+    </ul>
+
+</div>
+
+   <div class="card">
+
+    <a href="/">🔄 Generate Another Startup</a>
+
+    <br><br>
+
+    <a href="/reports">📊 View Saved Reports</a>
+
+    <br><br>
+
+    <a href="/download_pdf">
+        📄 Download PDF Report
+    </a>
+
+</div>
+
+</div>
+
+</body>
+</html>

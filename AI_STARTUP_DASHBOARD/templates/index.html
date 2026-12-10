@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StartupGPT Pro</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚀 StartupGPT Pro Dashboard</h1>
+
+<div class="card">
+
+<form method="POST" action="/generate">
+
+<label>Industry</label>
+<input type="text" name="industry" required>
+
+<label>Interest Area</label>
+<input type="text" name="interest" required>
+
+<label>Budget</label>
+<input type="number" name="budget" required>
+
+<label>Team Size</label>
+<input type="number" name="team" required>
+
+<button type="submit">
+Generate Startup
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
