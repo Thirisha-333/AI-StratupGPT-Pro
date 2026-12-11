@@ -2,8 +2,6 @@
 
 A Flask web app that generates a startup idea and a full analysis report from a few inputs. It includes SWOT analysis, success probability, revenue forecast, and AI-style recommendations. Every result is saved to a SQLite database and can be exported as a PDF.
 
-> **Note:** The scores and insights are randomly generated for demonstration. They are not based on real market data or a trained ML model.
-
 ## ✨ Features
 
 - **Startup idea generator**: builds an idea from your chosen industry
